@@ -14,14 +14,24 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.70",
-      "buildVersion": "71",
-      "versionDate": "2026-11-26T12:01:10Z",
-      "versionDescription": "WNSS iOS 1.0.70 build 71 — AltStore package.",
-      "localizedDescription": "WNSS iOS 1.0.70 build 71 — AltStore package.",
+      "version": "1.0.72",
+      "buildVersion": "73",
+      "versionDate": "2026-12-02T14:43:55Z",
+      "versionDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
+      "localizedDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
       "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
-      "size": 14113628,
+      "size": 14152865,
       "versions": [
+        {
+          "version": "1.0.72",
+          "buildVersion": "73",
+          "date": "2026-12-02T14:43:55Z",
+          "localizedDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
+          "size": 14152865,
+          "sha256": "805ab463f25b4bc28fa049a133cee51882b3df3b539d4e786d5ecd40471a62ef",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.70",
           "buildVersion": "71",
@@ -36,7 +46,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.70-71",
+    "wnssCurrentReleaseFolder": "releases/1.0.72-73",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
