@@ -433,14 +433,11 @@ PY
 python3 - "$INDEX_HTML" "$SOURCE_URL" "$RELEASE_DOWNLOAD_URL" "$TARGET_VERSION" "$TARGET_BUILD" "$SIZE" "$SHA" "$ICON_URL" "$RELEASE_FOLDER_REL" <<'PY'
 import html
 import sys
-from urllib.parse import quote
 
 (
     path, source_url, download_url, version, build, size, sha, icon_url, release_folder,
 ) = sys.argv[1:10]
 
-source_link = source_url + "?v=" + build
-add_url = "altstore://source?url=" + quote(source_link, safe="")
 e = html.escape
 
 page = f"""<!doctype html>
@@ -492,7 +489,6 @@ page = f"""<!doctype html>
       text-decoration: none;
       font-weight: 700;
     }}
-    a.button.secondary {{ background: #e8e6df; color: #0b1b3a; }}
     dl {{ display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 22px 0 0; }}
     dt {{ color: #5b6678; }}
     dd {{ margin: 0; overflow-wrap: anywhere; }}
@@ -504,16 +500,14 @@ page = f"""<!doctype html>
       <img src="{e(icon_url)}" alt="WNSS app icon">
       <div>
         <h1>WNSS for iPhone</h1>
-        <p>Add this source to AltStore, then install or refresh WNSS.</p>
+        <p>Download the IPA, then open AltStore Classic and tap My Apps → + to install it.</p>
       </div>
     </div>
 
     <div class="version">WNSS v{e(version)} · build {e(build)}</div>
 
     <div class="actions">
-      <a class="button" href="{e(add_url)}">Add to AltStore</a>
-      <a class="button secondary" href="{e(source_link)}">Open altstore.json</a>
-      <a class="button secondary" href="{e(download_url)}">Download IPA</a>
+      <a class="button" href="{e(download_url)}">Download IPA</a>
     </div>
 
     <dl>
