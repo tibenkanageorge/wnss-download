@@ -288,9 +288,10 @@ BUILD_IN_IPA=$(ipa_plist_value "$PUBLISHED_IPA" CFBundleVersion)
 DATE=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 
 python3 - "$ALTSTORE_JSON" "$BUNDLE" "$TARGET_VERSION" "$TARGET_BUILD" "$DATE" "$NOTES_TEXT" \
-    "$DOWNLOAD_URL" "$ICON_URL" "$SIZE" "$SHA" "$MIN_OS" "$RELEASE_FOLDER_REL" "$BASE_URL" "$SOURCE_URL" <<'PY'
+    "$RELEASE_DOWNLOAD_URL" "$ICON_URL" "$SIZE" "$SHA" "$MIN_OS" "$RELEASE_FOLDER_REL" "$BASE_URL" "$SOURCE_URL" <<'PY'
 import json
 import os
+import re
 import sys
 
 (
@@ -356,6 +357,16 @@ version_entry.update({
     "minOSVersion": min_os,
 })
 
+# A previously listed build must keep downloading that exact build.
+for item in versions:
+    item_version = str(item.get("version", ""))
+    item_build = str(item.get("buildVersion", ""))
+    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", item_version) or not re.fullmatch(r"[0-9]+", item_build):
+        continue
+    item_path = f"releases/{item_version}-{item_build}/WNSS.ipa"
+    if os.path.isfile(os.path.join(os.path.dirname(path), item_path)):
+        item["downloadURL"] = f"{base_url}/{item_path}"
+
 versions.sort(
     key=lambda item: (item.get("date", ""), str(item.get("buildVersion", ""))),
     reverse=True,
@@ -419,7 +430,7 @@ image.save(path, optimize=True)
 print(f"Updated {path} -> {url}")
 PY
 
-python3 - "$INDEX_HTML" "$SOURCE_URL" "$DOWNLOAD_URL" "$TARGET_VERSION" "$TARGET_BUILD" "$SIZE" "$SHA" "$ICON_URL" "$RELEASE_FOLDER_REL" <<'PY'
+python3 - "$INDEX_HTML" "$SOURCE_URL" "$RELEASE_DOWNLOAD_URL" "$TARGET_VERSION" "$TARGET_BUILD" "$SIZE" "$SHA" "$ICON_URL" "$RELEASE_FOLDER_REL" <<'PY'
 import html
 import sys
 from urllib.parse import quote

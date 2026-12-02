@@ -14,20 +14,30 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.73",
-      "buildVersion": "74",
-      "versionDate": "2026-12-02T21:26:45Z",
-      "versionDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
-      "localizedDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
-      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
-      "size": 14152865,
+      "version": "1.0.75",
+      "buildVersion": "76",
+      "versionDate": "2026-12-02T22:26:02Z",
+      "versionDescription": "Adds date-range PDF export and published custom report questions to iPhone. Keeps the in-app update prompt.",
+      "localizedDescription": "Adds date-range PDF export and published custom report questions to iPhone. Keeps the in-app update prompt.",
+      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.75-76/WNSS.ipa",
+      "size": 14220311,
       "versions": [
+        {
+          "version": "1.0.75",
+          "buildVersion": "76",
+          "date": "2026-12-02T22:26:02Z",
+          "localizedDescription": "Adds date-range PDF export and published custom report questions to iPhone. Keeps the in-app update prompt.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.75-76/WNSS.ipa",
+          "size": 14220311,
+          "sha256": "5279fe6fdd0b9acea0bab9779ae212d7bfc8695725dad7b124670df414759820",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.73",
           "buildVersion": "74",
           "date": "2026-12-02T21:26:45Z",
           "localizedDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
-          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.73-74/WNSS.ipa",
           "size": 14152865,
           "sha256": "2f89c6821073de96643d5edf8cd0cdd3af0cd2c04e3198943b29ce9d78c8abfe",
           "minOSVersion": "17.0"
@@ -37,7 +47,7 @@
           "buildVersion": "73",
           "date": "2026-12-02T14:43:55Z",
           "localizedDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
-          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.72-73/WNSS.ipa",
           "size": 14152865,
           "sha256": "805ab463f25b4bc28fa049a133cee51882b3df3b539d4e786d5ecd40471a62ef",
           "minOSVersion": "17.0"
@@ -47,7 +57,7 @@
           "buildVersion": "71",
           "date": "2026-11-26T12:01:10Z",
           "localizedDescription": "WNSS iOS 1.0.70 build 71 — AltStore package.",
-          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.70-71/WNSS.ipa",
           "size": 14113628,
           "sha256": "4c61594162c79ecab2d66130c249c623feba66847e5e12de75202589a1130183",
           "minOSVersion": "17.0"
@@ -56,7 +66,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.73-74",
+    "wnssCurrentReleaseFolder": "releases/1.0.75-76",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
