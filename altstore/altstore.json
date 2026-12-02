@@ -14,14 +14,24 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.72",
-      "buildVersion": "73",
-      "versionDate": "2026-12-02T14:43:55Z",
-      "versionDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
-      "localizedDescription": "Versioned weekly reporting forms and one aggregate PDF for the selected reporting range.",
+      "version": "1.0.73",
+      "buildVersion": "74",
+      "versionDate": "2026-12-02T21:26:45Z",
+      "versionDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
+      "localizedDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
       "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
       "size": 14152865,
       "versions": [
+        {
+          "version": "1.0.73",
+          "buildVersion": "74",
+          "date": "2026-12-02T21:26:45Z",
+          "localizedDescription": "Removes the aggregate summary card from the phone dashboard. Weekly reports and aggregate PDF export are unchanged.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/WNSS.ipa",
+          "size": 14152865,
+          "sha256": "2f89c6821073de96643d5edf8cd0cdd3af0cd2c04e3198943b29ce9d78c8abfe",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.72",
           "buildVersion": "73",
@@ -46,7 +56,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.72-73",
+    "wnssCurrentReleaseFolder": "releases/1.0.73-74",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
