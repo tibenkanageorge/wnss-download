@@ -14,14 +14,24 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.75",
-      "buildVersion": "76",
-      "versionDate": "2026-12-02T22:26:02Z",
-      "versionDescription": "Adds date-range PDF export and published custom report questions to iPhone. Keeps the in-app update prompt.",
-      "localizedDescription": "Adds date-range PDF export and published custom report questions to iPhone. Keeps the in-app update prompt.",
-      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.75-76/WNSS.ipa",
-      "size": 14220311,
+      "version": "1.0.76",
+      "buildVersion": "77",
+      "versionDate": "2026-12-02T23:01:26Z",
+      "versionDescription": "Makes Export PDF range easy to see under Weekly reports on Android and iPhone, with a dark button, white text, and a PDF icon. The iPhone export dialog also uses readable labels. Reporting data and PDF calculations are unchanged.",
+      "localizedDescription": "Makes Export PDF range easy to see under Weekly reports on Android and iPhone, with a dark button, white text, and a PDF icon. The iPhone export dialog also uses readable labels. Reporting data and PDF calculations are unchanged.",
+      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.76-77/WNSS.ipa",
+      "size": 14225205,
       "versions": [
+        {
+          "version": "1.0.76",
+          "buildVersion": "77",
+          "date": "2026-12-02T23:01:26Z",
+          "localizedDescription": "Makes Export PDF range easy to see under Weekly reports on Android and iPhone, with a dark button, white text, and a PDF icon. The iPhone export dialog also uses readable labels. Reporting data and PDF calculations are unchanged.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.76-77/WNSS.ipa",
+          "size": 14225205,
+          "sha256": "7e86ccf5db6f3dc3a44027ec9cdb196b9802b64d92a59a6cd024295370d34187",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.75",
           "buildVersion": "76",
@@ -66,7 +76,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.75-76",
+    "wnssCurrentReleaseFolder": "releases/1.0.76-77",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
