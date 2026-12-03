@@ -14,14 +14,24 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.76",
-      "buildVersion": "77",
-      "versionDate": "2026-12-02T23:01:26Z",
-      "versionDescription": "Makes Export PDF range easy to see under Weekly reports on Android and iPhone, with a dark button, white text, and a PDF icon. The iPhone export dialog also uses readable labels. Reporting data and PDF calculations are unchanged.",
-      "localizedDescription": "Makes Export PDF range easy to see under Weekly reports on Android and iPhone, with a dark button, white text, and a PDF icon. The iPhone export dialog also uses readable labels. Reporting data and PDF calculations are unchanged.",
-      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.76-77/WNSS.ipa",
-      "size": 14225205,
+      "version": "1.0.77",
+      "buildVersion": "78",
+      "versionDate": "2026-12-03T01:25:36Z",
+      "versionDescription": "Removes technical sign-in errors and the overlapping version label from the sign-in screen. Shows clear messages when sign-in fails. The app version remains in About.",
+      "localizedDescription": "Removes technical sign-in errors and the overlapping version label from the sign-in screen. Shows clear messages when sign-in fails. The app version remains in About.",
+      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.77-78/WNSS.ipa",
+      "size": 14231622,
       "versions": [
+        {
+          "version": "1.0.77",
+          "buildVersion": "78",
+          "date": "2026-12-03T01:25:36Z",
+          "localizedDescription": "Removes technical sign-in errors and the overlapping version label from the sign-in screen. Shows clear messages when sign-in fails. The app version remains in About.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.77-78/WNSS.ipa",
+          "size": 14231622,
+          "sha256": "2656d77d8414e83b2d6f8d6be6a70b35f88f8dca8403c7a934e1ef2f0e000cf6",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.76",
           "buildVersion": "77",
@@ -76,7 +86,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.76-77",
+    "wnssCurrentReleaseFolder": "releases/1.0.77-78",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
