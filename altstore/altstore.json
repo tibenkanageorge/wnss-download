@@ -14,14 +14,24 @@
       "iconURL": "https://tibenkanageorge.github.io/wnss-download/altstore/icon.png",
       "tintColor": "0B1B3A",
       "category": "Medical",
-      "version": "1.0.77",
-      "buildVersion": "78",
-      "versionDate": "2026-12-03T01:25:36Z",
-      "versionDescription": "Removes technical sign-in errors and the overlapping version label from the sign-in screen. Shows clear messages when sign-in fails. The app version remains in About.",
-      "localizedDescription": "Removes technical sign-in errors and the overlapping version label from the sign-in screen. Shows clear messages when sign-in fails. The app version remains in About.",
-      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.77-78/WNSS.ipa",
-      "size": 14231622,
+      "version": "1.0.78",
+      "buildVersion": "79",
+      "versionDate": "2026-12-04T10:02:37Z",
+      "versionDescription": "Signs facility users out after an administrator reassigns them. Keeps old offline drafts separate from the new facility.",
+      "localizedDescription": "Signs facility users out after an administrator reassigns them. Keeps old offline drafts separate from the new facility.",
+      "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.78-79/WNSS.ipa",
+      "size": 14235014,
       "versions": [
+        {
+          "version": "1.0.78",
+          "buildVersion": "79",
+          "date": "2026-12-04T10:02:37Z",
+          "localizedDescription": "Signs facility users out after an administrator reassigns them. Keeps old offline drafts separate from the new facility.",
+          "downloadURL": "https://tibenkanageorge.github.io/wnss-download/altstore/releases/1.0.78-79/WNSS.ipa",
+          "size": 14235014,
+          "sha256": "6543c4d0a7e317ca263c05899d6f02c2db41c2fcc235bcf32727f9d1bb8c8946",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.77",
           "buildVersion": "78",
@@ -86,7 +96,7 @@
     }
   ],
   "userInfo": {
-    "wnssCurrentReleaseFolder": "releases/1.0.77-78",
+    "wnssCurrentReleaseFolder": "releases/1.0.78-79",
     "wnssSourceURL": "https://tibenkanageorge.github.io/wnss-download/altstore/altstore.json"
   }
 }
